@@ -43,9 +43,9 @@ export async function generateSessionSummary(
     \`\`\`
     
     Format the output exactly like this:
-    **Summary:** [Your summary here]
+    Summary: [Your summary here]
     
-    **Action Items:**
+    Action Items:
     - [Action item 1]
     - [Action item 2]
   `
