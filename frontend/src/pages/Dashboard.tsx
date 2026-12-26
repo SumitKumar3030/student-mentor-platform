@@ -185,14 +185,14 @@ export default function Dashboard() {
               Workspace
             </p>
             <div className="flex items-center gap-3">
-              <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-500 to-[#FF5722] flex items-center justify-center text-white font-bold shadow-sm">
+              <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-600 to-[#ff4d17] flex items-center justify-center text-white font-bold shadow-sm">
                 {profile?.name?.charAt(0) || "U"}
               </div>
               <div className="overflow-hidden">
                 <p className="text-sm font-semibold text-slate-900 truncate">
                   {profile?.name || "User"}
                 </p>
-                <p className="text-xs text-slate-500 truncate">{user?.email}</p>
+                <p className="text-xs text-slate-700 truncate">{user?.email}</p>
               </div>
             </div>
           </div>
@@ -200,16 +200,16 @@ export default function Dashboard() {
           <button className="w-full flex items-center gap-3 px-3 py-2.5 bg-brand-50 text-brand-600 rounded-lg text-sm font-semibold transition-colors">
             <LayoutDashboard size={18} /> Dashboard
           </button>
-          <button className="w-full flex items-center gap-3 px-3 py-2.5 text-slate-600 hover:text-slate-900 hover:bg-slate-50 rounded-lg text-sm font-medium transition-colors">
+          <button className="w-full flex items-center gap-3 px-3 py-2.5 text-slate-700 hover:text-slate-900 hover:bg-slate-50 rounded-lg text-sm font-medium transition-colors">
             <History size={18} /> History
           </button>
-          <button className="w-full flex items-center gap-3 px-3 py-2.5 text-slate-600 hover:text-slate-900 hover:bg-slate-50 rounded-lg text-sm font-medium transition-colors">
+          <button className="w-full flex items-center gap-3 px-3 py-2.5 text-slate-700 hover:text-slate-900 hover:bg-slate-50 rounded-lg text-sm font-medium transition-colors">
             <Settings size={18} /> Settings
           </button>
         </div>
 
         {/* App Quote */}
-        <div className="p-4 mx-4 mb-4 bg-slate-50 rounded-xl border border-slate-100">
+        <div className="p-4 mx-4 mb-4 bg-slate-50 rounded-xl border border-slate-700">
           <Sparkles className="text-brand-500 mb-2" size={20} />
           <p className="text-xs font-medium text-slate-600 leading-relaxed italic">
             "Code together. Learn faster. Build the future."
