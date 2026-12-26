@@ -209,7 +209,7 @@ export default function Dashboard() {
         </div>
 
         {/* App Quote */}
-<div className="p-4 mx-4 mb-4 bg-gradient-to-br from-slate-100 to-slate-50 rounded-xl border border-slate-300 shadow-sm hover:shadow-md transition-shadow duration-200">
+<div className="p-4 mx-4 mb-4 bg-gradient-to-br from-slate-100 to-slate-50 rounded-xl border border-slate-500 shadow-sm hover:shadow-md transition-shadow duration-200">
   <Sparkles className="text-brand-600 mb-2" size={20} />
   <p className="text-xs font-medium text-slate-800 leading-relaxed italic">
     "Code together💻. Learn faster. Build the future."
@@ -217,13 +217,13 @@ export default function Dashboard() {
 </div>
 
 
-        <div className="p-4 border-t border-slate-100">
+        <div className="p-4 border-t border-slate-500">
           <button
             onClick={async () => {
               await signOut();
               navigate("/login");
             }}
-            className="w-full flex items-center justify-center gap-2 px-3 py-2 border border-slate-200 hover:bg-slate-50 text-slate-600 hover:text-slate-900 rounded-lg text-sm font-medium transition-colors"
+            className="w-full flex items-center justify-center gap-2 px-3 py-2 border border-slate-500 hover:bg-slate-50 text-slate-700 hover:text-slate-900 rounded-lg text-sm font-medium transition-colors"
           >
             <LogOut size={16} /> Sign Out
           </button>
