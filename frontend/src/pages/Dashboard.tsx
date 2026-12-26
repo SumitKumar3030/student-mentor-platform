@@ -209,12 +209,13 @@ export default function Dashboard() {
         </div>
 
         {/* App Quote */}
-        <div className="p-4 mx-4 mb-4 bg-gradient-to-br from-white to-slate-50 rounded-xl border border-slate-200/90 shadow-md shadow-slate-200/60 hover:shadow-lg transition-shadow duration-200">
-          <Sparkles className="text-brand-600 mb-2" size={20} />
-          <p className="text-xs font-medium text-slate-700 leading-relaxed italic">
-            "Code together💻. Learn faster. Build the future."
-          </p>
-        </div>
+<div className="p-4 mx-4 mb-4 bg-gradient-to-br from-slate-100 to-slate-50 rounded-xl border border-slate-300 shadow-sm hover:shadow-md transition-shadow duration-200">
+  <Sparkles className="text-brand-600 mb-2" size={20} />
+  <p className="text-xs font-medium text-slate-800 leading-relaxed italic">
+    "Code together💻. Learn faster. Build the future."
+  </p>
+</div>
+
 
         <div className="p-4 border-t border-slate-100">
           <button
