@@ -162,12 +162,12 @@ export default function Dashboard() {
 
       {/* 💻 SIDEBAR (Desktop & Mobile) */}
       <aside
-        className={`fixed md:sticky top-0 left-0 h-full w-64 bg-white border-r border-slate-200 z-50 flex flex-col transition-transform duration-300 md:translate-x-0 ${isSidebarOpen ? "translate-x-0" : "-translate-x-full"}`}
+        className={`fixed md:sticky top-0 left-0 h-full w-64 bg-white border-r border-slate-700 z-50 flex flex-col transition-transform duration-300 md:translate-x-0 ${isSidebarOpen ? "translate-x-0" : "-translate-x-full"}`}
       >
         <div className="h-16 flex items-center justify-between px-6 border-b border-slate-100">
           <div className="flex items-center gap-2">
             <PairPulseLogo className="w-8 h-8" />
-            <span className="text-lg font-bold text-slate-900 tracking-tight">
+            <span className="text-lg font-bold text-slate-900 tracking-tight text-shadow-2xs text-shadow-sky-900">
               PairPulse
             </span>
           </div>
@@ -181,7 +181,7 @@ export default function Dashboard() {
 
         <div className="p-4 flex-1 space-y-1">
           <div className="px-3 pb-4">
-            <p className="text-[10px] font-bold text-slate-400 uppercase tracking-wider mb-2">
+            <p className="text-[10px] font-bold text-slate-900 uppercase tracking-wider mb-2">
               Workspace
             </p>
             <div className="flex items-center gap-3">
