@@ -241,14 +241,18 @@ export default function Dashboard() {
             >
               <Menu size={24} />
             </button>
+
             <div className="md:hidden flex items-center gap-2">
               <PairPulseLogo className="w-6 h-6" />
               <span className="font-bold text-slate-900">PairPulse</span>
             </div>
+
             <h1 className="hidden md:block text-xl font-bold text-slate-900">
               {greeting}, {profile?.name?.split(" ")[0] || "there"} 👋
             </h1>
+
           </div>
+
           <div className="flex items-center gap-3">
             <button
               onClick={() => setShowCreateModal(true)}
@@ -265,7 +269,7 @@ export default function Dashboard() {
           <div className="max-w-6xl mx-auto space-y-6 md:space-y-8">
             {/* Stats Grid */}
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
-              <div className="bg-white border border-slate-200 rounded-2xl p-4 md:p-5 shadow-sm hover:shadow-md transition-shadow">
+              <div className="bg-white border border-slate-300 rounded-2xl p-4 md:p-5 shadow-sm hover:shadow-md transition-shadow">
                 <div className="flex items-center gap-2 text-slate-500 mb-3">
                   <div className="p-1.5 bg-blue-50 rounded-md text-blue-600">
                     <Video size={16} />
@@ -345,13 +349,13 @@ export default function Dashboard() {
                       setCode(e.target.value.replace(/\D/g, "").slice(0, 6))
                     }
                     placeholder="000000"
-                    className="flex-1 px-3 py-3 bg-slate-50 border border-slate-200 rounded-xl text-center text-xl tracking-[0.3em] font-mono text-slate-900 focus:bg-white focus:border-brand-500 focus:ring-4 focus:ring-brand-500/10 outline-none transition-all"
+                    className="flex-1 px-3 py-3 bg-slate-200 border border-slate-400 rounded-xl text-center text-xl tracking-[0.3em] font-mono text-slate-900 focus:bg-white focus:border-brand-500 focus:ring-4 focus:ring-brand-500/10 outline-none transition-all"
                     maxLength={6}
                   />
                   <button
                     onClick={handleJoin}
                     disabled={joining || code.length !== 6}
-                    className="px-6 bg-brand-600 hover:bg-brand-500 disabled:opacity-50 disabled:cursor-not-allowed rounded-xl font-bold text-white transition-all shadow-md shadow-brand-500/20"
+                    className="px-6 border-e-indigo-900 hover:bg-brand-600 disabled:opacity-50 disabled:cursor-not-allowed rounded-xl font-bold text-white transition-all shadow-md shadow-brand-500/20"
                   >
                     {joining ? (
                       <Loader2 size={18} className="animate-spin" />
