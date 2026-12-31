@@ -355,7 +355,7 @@ export default function Dashboard() {
                   <button
                     onClick={handleJoin}
                     disabled={joining || code.length !== 6}
-                    className="px-6 bg-amber-200 hover:bg-brand-600 disabled:opacity-50 disabled:cursor-not-allowed rounded-xl font-bold text-white transition-all shadow-md shadow-brand-500/20"
+                    className="px-6 bg-gray-900 hover:bg-brand-600 disabled:opacity-50 disabled:cursor-not-allowed rounded-xl font-bold text-white transition-all shadow-md shadow-brand-500/20"
                   >
                     {joining ? (
                       <Loader2 size={18} className="animate-spin" />
